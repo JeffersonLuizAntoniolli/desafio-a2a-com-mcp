@@ -1,0 +1,58 @@
+[
+  {
+    "method": "tools/call",
+    "id": "4e18e4b3f5d9",
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": "reservar_sala",
+    "retry": false
+  },
+  {
+    "method": "tools/list",
+    "id": 1,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": null,
+    "retry": false
+  },
+  {
+    "method": "resources/read",
+    "id": 2,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": null,
+    "retry": false
+  },
+  {
+    "method": "tools/call",
+    "id": 3,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": "reservar_sala",
+    "retry": false
+  },
+  {
+    "method": "tools/list",
+    "id": 4,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": null,
+    "retry": false
+  },
+  {
+    "method": "resources/read",
+    "id": 5,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": null,
+    "retry": false
+  },
+  {
+    "method": "tools/call",
+    "id": 6,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": "reservar_sala",
+    "retry": false
+  },
+  {
+    "method": "tools/call",
+    "id": 7,
+    "traceparent": "00-19bf43e35282e916fcfa078a9f642d61-6f05620b8fd219de-01",
+    "name": "reservar_sala",
+    "retry": true
+  }
+]
